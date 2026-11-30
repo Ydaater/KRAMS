@@ -1,0 +1,27 @@
+﻿l_english:
+ # ===== ENG Decisions =====
+ ENG_request_fleet_SRI:0 "Request the Fleet from Socialist Italy"
+ ENG_request_fleet_SRI_desc:0 "Ask our comrades to transfer their fleet to our command. If they accept, the recipient country will receive +50 Political Power. If they refuse, the 100 Political Power we spent will be refunded."
+ ENG_request_fleet_FRA:0 "Request the Fleet from the Commune of France"
+ ENG_request_fleet_FRA_desc:0 "Ask our comrades to transfer their fleet to our command. If they accept, the recipient country will receive +50 Political Power. If they refuse, the 100 Political Power we spent will be refunded."
+ ENG_request_fleet_SPA:0 "Request the Fleet from Spain"
+ ENG_request_fleet_SPA_desc:0 "Ask our comrades to transfer their fleet to our command. If they accept, the recipient country will receive +50 Political Power. If they refuse, the 100 Political Power we spent will be refunded."
+ ENG_request_fleet_RUS:0 "Request the Fleet from Russia"
+ ENG_request_fleet_RUS_desc:0 "Ask revolutionary Russia to transfer its fleet to our command. If they accept, the recipient country will receive +50 Political Power. If they refuse, the 100 Political Power we spent will be refunded."
+ # ===== CAN Decisions =====
+ CAN_request_fleet_AST:0 "Request the Fleet from Australia"
+ CAN_request_fleet_AST_desc:0 "Ask our ally to transfer its fleet to our command. If they accept, the recipient country will receive +50 Political Power. If they refuse, the 100 Political Power we spent will be refunded."
+ CAN_request_fleet_NFA:0 "Request the Fleet from North Africa"
+ CAN_request_fleet_NFA_desc:0 "Ask our ally to transfer its fleet to our command. If they accept, the recipient country will receive +50 Political Power. If they refuse, the 100 Political Power we spent will be refunded."
+ CAN_request_fleet_RAJ:0 "Request the Fleet from British India"
+ CAN_request_fleet_RAJ_desc:0 "Ask our ally to transfer its fleet to our command. If they accept, the recipient country will receive +50 Political Power. If they refuse, the 100 Political Power we spent will be refunded."
+ # ===== ENG Events (1, 2, 3, 7) =====
+ fleet_transfer.1.t:0 "Fleet Transfer Request"
+ fleet_transfer.1.d:0 "[ENG.GetName] is requesting that we transfer our fleet to their command."
+ fleet_transfer.1.a:0 "Transfer the Fleet (+50 Political Power)"
+ fleet_transfer.1.b:0 "Refuse"
+ # ===== CAN Events (4, 5, 6) =====
+ fleet_transfer.4.t:0 "Fleet Transfer Request"
+ fleet_transfer.4.d:0 "[CAN.GetName] is requesting that we transfer our fleet to their command."
+ fleet_transfer.4.a:0 "Transfer the Fleet (+50 Political Power)"
+ fleet_transfer.4.b:0 "Refuse"

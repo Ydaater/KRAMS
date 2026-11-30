@@ -1,0 +1,32 @@
+﻿l_english:
+ # ===== Categories =====
+ FRA_internationale_category:0 "Internationale"
+ foreign_politics:0 "Foreign Policy"
+
+ # ===== Puppet Type (Autonomy Level) =====
+ auto2:0 "Integrated State"
+ auto2_desc:0 "A fully subordinated satellite state. It transfers all of its industry and trade to its overlord and cannot break free or change its autonomy level."
+
+ # ===== FRA Decisions (Integration) =====
+ FRA_Integratet_ENG:0 "Integrate the Union of Britain"
+ FRA_Integratet_ENG_desc:0 "Turn the Union of Britain into our satellite state and take over its dockyards and navy."
+ FRA_Integratet_SPA:0 "Integrate Spain"
+ FRA_Integratet_SPA_desc:0 "Turn revolutionary Spain into our satellite state and take over its navy."
+ FRA_Integratet_IRE:0 "Integrate Ireland"
+ FRA_Integratet_IRE_desc:0 "Turn Ireland into our satellite state and take over its navy."
+ FRA_Integratet_SRI:0 "Integrate the Socialist Republic of Italy"
+ FRA_Integratet_SRI_desc:0 "Turn the Socialist Republic of Italy into our satellite state and take over its dockyards and navy."
+ FRA_Integratet_NOR:0 "Integrate Norway"
+ FRA_Integratet_NOR_desc:0 "Turn Norway into our satellite state and take over its navy."
+ FRA_Integratet_MEX:0 "Integrate Mexico"
+ FRA_Integratet_MEX_desc:0 "Turn Mexico into our satellite state and take over its navy."
+ FRA_Integratet_VVS:0 "Develop the Air Force"
+ FRA_Integratet_VVS_desc:0 "Complete key aviation focuses and gain Air Experience."
+
+ # ===== ENG Decisions (Integration) =====
+ ENG_Integratet_IRE:0 "Integrate Ireland"
+ ENG_Integratet_IRE_desc:0 "Turn Ireland into our satellite state and take over its navy."
+ ENG_Integratet_NOR:0 "Integrate Norway"
+ ENG_Integratet_NOR_desc:0 "Turn Norway into our satellite state and take over its navy."
+ ENG_Integratet_MEX:0 "Integrate Mexico"
+ ENG_Integratet_MEX_desc:0 "Turn Mexico into our satellite state and take over its navy."

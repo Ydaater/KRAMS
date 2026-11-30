@@ -1,0 +1,9 @@
+﻿l_english:
+ generic_mp_annex_category:0 "Host Administration"
+ MP_annex_all:0 "Perform All Annexations (Host)"
+ MP_annex_all_desc:0 "Colombia, Peru, Bolivia, Ecuador, Paraguay, Ethiopia, Somalia, Tibet, and Bhutan are merged into a new country, A37 (the 'Black Wednesday' national spirit, Closed Economy, and all industry destroyed). Morocco and Liberia are transferred to France in Algiers. Haiti, the Dominican Republic, and Cuba are transferred to the West Indies Federation. Lithuania is transferred to Poland. Belarus is transferred to Ukraine. All transferred states become core states of their respective recipients. Only available to the host."
+ A37_DEF_LONG:0 "State of A37"
+ A37:0 "A37"
+ A37_ADJ:0 "A37"
+ KRW_black_wednesday:0 "Black Wednesday"
+ KRW_black_wednesday_desc:0 "An economic and demographic catastrophe. Production, construction, and mobilization are almost completely paralyzed."
