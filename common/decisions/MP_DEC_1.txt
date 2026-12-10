@@ -127,38 +127,7 @@ FRA_internationale_category = {
 		ai_will_do = { factor = 0 }
 	}
 	
-	1Экономическая_интеграция_Ирландии = {
-		icon = generic_break_treaty
-		allowed = { tag = FRA }
-		visible = {
-			ENG = { is_ai = yes }
-		}
-		#cost = 100
-		available = {
-			ENG = { is_ai = yes }
-			NOT = { IRE = { is_in_faction_with = FRA }}
-		}
-		
-		#fire_only_once = yes
-
-		#fire_only_once = yes
-		complete_effect = {
-			FRA = {
-				#add_political_power = 100
-				set_autonomy = {
-					target = IRE
-					autonomy_state = auto2
-				}
-			}
-			IRE = {
-				119 = {
-					remove_building = { type = dockyard level = 2 }
-				}
-				transfer_navy = { target = FRA }
-				}
-		}
-		ai_will_do = { factor = 0 }
-	}
+	
 	
 	1Экономическая_интеграция_Италии = {
 		icon = generic_break_treaty
@@ -266,48 +235,7 @@ FRA_internationale_category = {
 
 foreign_politics = { 
 	
-	2Экономическая_интеграция_Норвегии = {
-		icon = generic_break_treaty
-		allowed = { tag = ENG }
-		visible = {
-			NOR = { is_ai = yes }
-		}
-		available = {
-			USA = { is_ai = yes }
-			WCA = { is_ai = yes }
-			NOR = { is_ai = yes }
-		}
-		#cost = 100
-		#fire_only_once = yes
-
-		#fire_only_once = yes
-		complete_effect = {
-			ENG = {
-				#add_political_power = 100
-				set_autonomy = {
-					target = NOR
-					autonomy_state = auto2
-				}
-			}
-			NOR = {
-				every_navy_leader = {
-						remove_all_country_leader_roles = yes #not needed in GER
-						remove_civilian_advisor_roles = yes #not needed in GER
-						#remove_military_advisor_roles = yes #lets the player choose which trait to use as MHC
-					set_nationality = ENG
-				}
-				every_army_leader = { 
-						demote_to_general = yes
-						remove_all_country_leader_roles = yes #not needed in GER
-						remove_civilian_advisor_roles = yes #not needed in GER
-						#remove_military_advisor_roles = yes #lets the player choose which trait to use as MHC
-					set_nationality = ENG
-				}
-				transfer_navy = { target = ENG }
-				}
-		}
-		ai_will_do = { factor = 0 }
-	}
+	
 	
 	#2Экономическая_интеграция_Мексики = {
 	#	icon = generic_break_treaty
