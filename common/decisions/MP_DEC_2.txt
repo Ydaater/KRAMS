@@ -242,12 +242,7 @@ operations = {
 			has_capitulated = no
 		}
 		available = {
-			INC = {
-				OR = {
-					exists = no
-					NOT = { has_war_with = GEA}
-				}
-			}
+			GEA = { is_ai = yes }
 		}
 		custom_cost_text = CP_50
 		custom_cost_trigger = {
