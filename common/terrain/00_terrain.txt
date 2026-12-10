@@ -93,7 +93,7 @@ categories =  {
 		}
 
 		units = {
-			attack = -0.5
+			attack = -0.6
 			#movement = -0.4
 		}
 
