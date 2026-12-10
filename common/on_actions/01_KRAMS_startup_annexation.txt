@@ -34,7 +34,7 @@ on_actions = {
                 NOR = {
                 	if = { 
                 		limit = { is_ai = yes }
-                		add_ideas = NOR_industry_to_RUS_idea
+                		add_ideas = NOR_industry_to_eng_idea
                         every_navy_leader = {
 					        set_nationality = ENG
 				        }
@@ -193,6 +193,31 @@ on_actions = {
                 	if = { limit = { HOL = { exists = yes } } HOL = { every_owned_state = { add_core_of = BEL } } annex_country = { target = HOL transfer_troops = yes } }
 
                 }
+
+				310 = {
+					owner = {
+						give_resource_rights = {
+							receiver = IMP
+							state = 310
+						}
+					}
+				}
+				687 = {
+					owner = {
+						give_resource_rights = {
+							receiver = IMP
+							state = 687
+						}
+					}
+				}
+				820 = {
+					owner = {
+						give_resource_rights = {
+							receiver = IMP
+							state = 820
+						}
+					}
+				}
             }
         }
     }
