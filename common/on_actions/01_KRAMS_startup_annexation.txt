@@ -12,15 +12,65 @@ on_actions = {
                 }
                 IRE = {
                 	add_ideas = IRE_industry_to_eng_idea
+                    every_navy_leader = {
+					    set_nationality = ENG
+				     }
+				    every_army_leader = { 
+					    set_nationality = ENG
+				    }
+				    transfer_navy = { target = ENG }
+					add_equipment_to_stockpile = {
+						type = convoy_1
+						amount = -30
+					}
+					ENG = {
+						add_equipment_to_stockpile = {
+							type = convoy
+							amount = 30
+						}
+					}
+                }
 
+                NOR = {
+                	if = { 
+                		limit = { is_ai = yes }
+                		add_ideas = NOR_industry_to_RUS_idea
+                        every_navy_leader = {
+					        set_nationality = ENG
+				        }
+				        every_army_leader = { 
+					        set_nationality = ENG
+				        }
+						transfer_navy = { target = ENG }
+						add_equipment_to_stockpile = {
+							type = convoy_1
+							amount = -500
+						}
+						ENG = {
+							add_equipment_to_stockpile = {
+								type = convoy
+								amount = 500
+							}
+						}
+                	} 
                 }
 
                 FIN = {
                 	if = { 
                 		limit = { is_ai = yes }
                 		add_ideas = FIN_industry_to_RUS_idea
+                        transfer_navy = { target = RUS }
+						add_equipment_to_stockpile = {
+							type = convoy_1
+							amount = -20
+						}
+						RUS = {
+							add_equipment_to_stockpile = {
+								type = convoy
+								amount = 20
+							}
+						}
                 	} 
-
                 }
 
                 MON = {
@@ -31,11 +81,28 @@ on_actions = {
 
                 }
 
-                SPA = {
-                	if = { 
+               SPA = {
+                    if = { 
                 		limit = { is_ai = yes }
-                		add_ideas = SPA_industry_to_FRA_idea
+                	    add_ideas = SPA_industry_to_FRA_idea
+                        transfer_navy = { target = FRA }
+							type = convoy_1
+							amount = -150
+						}
+						FRA = {
+							add_equipment_to_stockpile = {
+								type = convoy
+								amount = 150
+							}
+						}
                 	} 
+                }
+				
+				ENG = {
+                	add_offsite_building = {
+						type = dockyard
+						level = 3
+					}
                 }
 
 
