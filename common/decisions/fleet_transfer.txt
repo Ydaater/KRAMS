@@ -169,7 +169,7 @@ foreign_politics = {
 			has_political_power > 99
 		}
 
-		cost = 100
+		cost = 50
 		days_remove = 16
 
 		complete_effect = {
@@ -178,4 +178,28 @@ foreign_politics = {
 
 		ai_will_do = { factor = 0 }
 	}
+	Забрать_флот_у_Гаваев = {
+		icon = generic_navy
+		allowed = { tag = CAN }
+
+		visible = {
+			CAN = { is_ai = no }
+		}
+
+		available = {
+			has_completed_focus = CAN_preparations_for_war
+			HAW = { is_in_faction_with = CAN }
+			has_political_power > 99
+		}
+
+		cost = 100
+		days_remove = 16
+
+		complete_effect = {
+			HAW = { transfer_navy = { target = CAN } }
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
 }
