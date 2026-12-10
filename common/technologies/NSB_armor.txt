@@ -607,7 +607,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1937 }
+			position = { x = 2 y = @1936 }
 		}
 
 		ai_will_do = {
@@ -711,7 +711,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1940 }
+			position = { x = 2 y = @1938 }
 		}
 
 		on_research_complete = {
@@ -867,7 +867,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1943 }
+			position = { x = 2 y = @1941 }
 		}
 
 		on_research_complete = {
@@ -991,7 +991,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1945 }
+			position = { x = 2 y = @1943 }
 		}
 
 		ai_will_do = {
@@ -1147,7 +1147,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 5 y = @1940 }
+			position = { x = 5 y = @1938 }
 		}
 
 		on_research_complete = {
@@ -1227,7 +1227,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 5 y = @1943 }
+			position = { x = 5 y = @1941 }
 		}
 
 		on_research_complete = {
@@ -1300,7 +1300,7 @@ technologies = {
 		start_year = 1940
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 9 y = @1941 }
+			position = { x = 9 y = @1940 }
 		}
 
 		path = {
@@ -1557,10 +1557,10 @@ technologies = {
 		show_effect_as_desc = yes
 
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 3 y = @1941 }
+			position = { x = 3 y = @1940 }
 		}
 
 		ai_will_do = {
@@ -1604,10 +1604,10 @@ technologies = {
 	armor_tech_4 = {
 
 		research_cost = 1
-		start_year = 1944
+		start_year = 1942
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 3 y = @1944 }
+			position = { x = 3 y = @1942 }
 		}
 
 		on_research_complete = {
@@ -1779,10 +1779,10 @@ technologies = {
 		}
 		show_effect_as_desc = yes
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1941 }
+			position = { x = 2 y = @1940 }
 		}
 
 		ai_will_do = {
@@ -1826,10 +1826,10 @@ technologies = {
 	engine_tech_4 = {
 
 		research_cost = 1
-		start_year = 1944
+		start_year = 1942
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1944 }
+			position = { x = 2 y = @1942 }
 		}
 		on_research_complete = {
 			custom_effect_tooltip = engine_tech_4_tt
