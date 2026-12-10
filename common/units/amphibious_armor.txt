@@ -58,13 +58,13 @@ sub_units = {
 			defence = -0.1
 		}
 		marsh = {
-			attack = 0.3
+			attack = 0.2
 		}
 		river = {
-			attack = 0.4
+			attack = 0.3
 		}
 		amphibious = {
-			attack = 0.6
+			attack = 0.5
 		}
 	}
 
@@ -126,13 +126,13 @@ sub_units = {
 			defence = -0.1
 		}
 		marsh = {
-			attack = 0.3
+			attack = 0.2
 		}
 		river = {
-			attack = 0.4
+			attack = 0.3
 		}
 		amphibious = {
-			attack = 0.6
+			attack = 0.5
 		}	
 	}
 
@@ -194,13 +194,13 @@ sub_units = {
 			defence = -0.1
 		}
 		marsh = {
-			attack = 0.3
+			attack = 0.2
 		}
 		river = {
-			attack = 0.4
+			attack = 0.3
 		}
 		amphibious = {
-			attack = 0.6
+			attack = 0.5
 		}	
 	}
 
@@ -262,13 +262,13 @@ sub_units = {
 			defence = -0.1
 		}
 		marsh = {
-			attack = 0.3
+			attack = 0.2
 		}
 		river = {
-			attack = 0.4
+			attack = 0.3
 		}
 		amphibious = {
-			attack = 0.6
+			attack = 0.5
 		}	
 	}
 }
