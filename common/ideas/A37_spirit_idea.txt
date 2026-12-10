@@ -30,6 +30,8 @@ ideas = {
 				tag = ENG
 				cic_to_target_factor = 1
 				mic_to_target_factor = 1
+			}
+			modifier = {
 				min_export = 0.50
 			}
 		}
@@ -41,6 +43,8 @@ ideas = {
 				tag = ENG
 				cic_to_target_factor = 1
 				mic_to_target_factor = 1
+			}
+			modifier = {
 				min_export = 0.50
 			}
 		}
@@ -53,6 +57,8 @@ ideas = {
 				tag = RUS
 				cic_to_target_factor = 1
 				mic_to_target_factor = 1
+			}
+			modifier = {
 				min_export = 0.50
 			}
 		}
@@ -65,6 +71,8 @@ ideas = {
 				tag = RUS
 				cic_to_target_factor = 1
 				mic_to_target_factor = 1
+			}
+			modifier = {
 				min_export = 0.50
 			}
 		}
@@ -77,6 +85,8 @@ ideas = {
 				tag = FRA
 				cic_to_target_factor = 1
 				mic_to_target_factor = 1
+			}
+			modifier = {
 				min_export = 0.50
 			}
 		}
