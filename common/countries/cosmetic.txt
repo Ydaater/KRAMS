@@ -261,6 +261,23 @@ CAN_north_america_dominion = {
 	color_ui = rgb { 235 0 0 }
 }
 
+CAN = {
+	color = rgb { 233 59 59 }
+	color_ui = rgb { 155 62 51 }
+}
+CAN_entente = {
+	color = rgb { 119 48 39 }
+	color_ui = rgb { 155 62 51 }
+}
+GBR = {
+	color = rgb { 150 0 24 }
+	color_ui = rgb { 150 0 24 }
+}
+GBR_britain = {
+	color = rgb { 150 0 24 }
+	color_ui = rgb { 150 0 24 }
+}
+
 CAN_UK = {
 	color = rgb { 119 48 39 }
 	color_ui = rgb { 155 62 51 }
