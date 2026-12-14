@@ -86,6 +86,7 @@ on_actions = {
                 		limit = { is_ai = yes }
                 	    add_ideas = SPA_industry_to_FRA_idea
                         transfer_navy = { target = FRA }
+						add_equipment_to_stockpile = {
 							type = convoy_1
 							amount = -150
 						}
