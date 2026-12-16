@@ -1,0 +1,49 @@
+# KRAMS: Annex Nepal into the Dominion of India AFTER the Indian civil war.
+# Standalone on_action: do not edit Nepal events or other KRAMS files.
+# on_daily_RAJ runs once per day only for RAJ (ROOT = RAJ).
+# Nepal must have become RAJ's subject by winning the Darjeeling minigame.
+# Nepal must have returned Uttaranchal (814), Darjeeling (887) and Sikkim (888).
+
+on_actions = {
+    on_daily_RAJ = {
+        effect = {
+            if = {
+                limit = {
+                    has_completed_focus = RAJ_indian_nightmare
+                    NOT = { has_country_flag = krams_raj_nepal_annexed }
+                    country_exists = NEP
+                    owns_state = 814 # Uttaranchal returned
+                    owns_state = 887 # Darjeeling returned
+                    owns_state = 888 # Sikkim returned
+                    NEP = {
+                        is_subject_of = RAJ
+                        has_country_flag = NEP_rana_regency_flag
+                    }
+                }
+
+                # One-time safeguard (the Nepal tag can be released again later).
+                set_country_flag = krams_raj_nepal_annexed
+
+                # Core the three returned Indian frontier states.
+                814 = { add_core_of = RAJ }
+                887 = { add_core_of = RAJ }
+                888 = { add_core_of = RAJ }
+
+                # Core Nepal's remaining land and transfer its troops/equipment.
+                NEP = {
+                    every_owned_state = { add_core_of = RAJ }
+                    transfer_units_fraction = {
+                        target = RAJ
+                        size = 1.0
+                        stockpile_ratio = 1.0
+                        army_ratio = 1.0
+                        navy_ratio = 1.0
+                        air_ratio = 1.0
+                    }
+                }
+                annex_country = { target = NEP transfer_troops = yes }
+                log = "[GetLogInfo]: KRAMS RAJ annexes Nepal after all 3 frontiers are returned"
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+# KRAMS: Standalone post-war Albanian annexation. No edits to KR events.
+# Requires the Balkan War to have ended without the Bulgarian defeat flag and former Albanian participation.
+
+on_actions = {
+    # KRAMS: Integrate Albania after Bulgaria's victory in the Fourth Balkan War.
+    on_daily_BUL = {
+        effect = {
+            if = {
+                limit = {
+                    has_global_flag = balkan_war_started
+                    has_global_flag = balkan_war_ended
+                    NOT = { has_country_flag = BUL_balkan_peace_loss }
+                    NOT = { has_country_flag = krams_bul_albania_annexed }
+                    NOT = { has_war_with = SER }
+                    country_exists = ALB
+                    NOT = { is_in_faction_with = ALB }
+                    ALB = {
+                        has_country_flag = ALB_joined_BUL_war
+                        NOT = { has_war_with = SER }
+                    }
+                }
+
+                # One-time safeguard.
+                set_country_flag = krams_bul_albania_annexed
+
+                # Include any territories awarded to Albania by the peace treaty.
+                ALB = {
+                    every_owned_state = { add_core_of = BUL }
+                    transfer_units_fraction = {
+                        target = BUL
+                        size = 1.0
+                        stockpile_ratio = 1.0
+                        army_ratio = 1.0
+                        navy_ratio = 1.0
+                        air_ratio = 1.0
+                    }
+                }
+
+                annex_country = { target = ALB transfer_troops = yes }
+                log = "[GetLogInfo]: KRAMS BUL annexes Albania after the Fourth Balkan War"
+            }
+        }
+    }
+}
