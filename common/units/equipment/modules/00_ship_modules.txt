@@ -91,7 +91,8 @@ equipment_modules = {
 		
 		add_stats = {
 			lg_attack = 1
-			build_cost_ic = 90	
+			build_cost_ic = 90
+			surface_visibility = 1
 		}
 		multiply_stats = {
 			naval_speed = -0.01
@@ -117,6 +118,7 @@ equipment_modules = {
 		add_stats = {
 			lg_attack = 1.5
 			build_cost_ic = 120
+			surface_visibility = 1
 			
 		}
 		multiply_stats = {
@@ -146,7 +148,8 @@ equipment_modules = {
 		
 		add_stats = {
 			lg_attack = 2
-			build_cost_ic = 150			
+			build_cost_ic = 150
+			surface_visibility = 1
 		}
 		
 		add_average_stats = {
@@ -175,7 +178,8 @@ equipment_modules = {
 		
 		add_stats = {
 			lg_attack = 3.0
-			build_cost_ic = 175	
+			build_cost_ic = 175
+			surface_visibility = 1
 		}
 		#build_cost_resources = {
 			#steel = 1
@@ -209,6 +213,7 @@ equipment_modules = {
 			lg_attack = 1
 			anti_air_attack = 1
 			build_cost_ic = 100
+			surface_visibility = 1
 		}
 		multiply_stats = {
 			naval_speed = -0.01
@@ -237,6 +242,7 @@ equipment_modules = {
 			lg_attack = 1.5
 			anti_air_attack = 2
 			build_cost_ic = 130
+			surface_visibility = 1
 		}
 		multiply_stats = {
 			naval_speed = -0.02
@@ -270,6 +276,7 @@ equipment_modules = {
 			lg_attack = 2
 			anti_air_attack = 3
 			build_cost_ic = 160
+			surface_visibility = 1
 		}
 		multiply_stats = {
 			naval_speed = -0.03
@@ -303,6 +310,7 @@ equipment_modules = {
 			lg_attack = 2.5
 			anti_air_attack = 4
 			build_cost_ic = 185
+			surface_visibility = 1
 		}
 		multiply_stats = {
 			naval_speed = -0.04
@@ -2073,6 +2081,7 @@ equipment_modules = {
 		add_stats = {
 			torpedo_attack = 18
 			build_cost_ic = 90
+			surface_visibility = 1
 		}
 		multiply_stats = {
 			naval_speed = -0.01			
@@ -2094,6 +2103,7 @@ equipment_modules = {
 			torpedo_attack = 24
 			naval_torpedo_hit_chance_factor = 0.01
 			build_cost_ic = 120
+			surface_visibility = 1
 		}
 		multiply_stats = {
 			naval_speed = -0.02		
@@ -2128,6 +2138,7 @@ equipment_modules = {
 			torpedo_attack = 30
 			build_cost_ic = 150
 			naval_torpedo_hit_chance_factor = 0.015
+			surface_visibility = 1
 		}
 		multiply_stats = {
 			naval_speed = -0.03			
@@ -2152,6 +2163,7 @@ equipment_modules = {
 			torpedo_attack = 36
 			build_cost_ic = 180
 			naval_torpedo_hit_chance_factor = 0.02
+			surface_visibility = 1
 		}
 		multiply_stats = {
 			naval_speed = -0.04			
@@ -3174,3 +3186,7 @@ equipment_modules = {
 		dismantle_cost_ic = 4000
 	}		
 }
+
+		
+		
+		
