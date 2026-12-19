@@ -163,8 +163,6 @@ new_convoy_raiding = {
 	}
 	convoy_raiding_efficiency_factor = 0.15
 	
-	krams_naval_mastery_active
-	
 	effect = {
 		 hidden_effect = {
 			 if = {
