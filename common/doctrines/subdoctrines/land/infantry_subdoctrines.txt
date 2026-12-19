@@ -604,7 +604,7 @@ irregulars = {
 
 	irregular_infantry = {
 		defense = 0.1
-		supply_consumption = -0.05
+		supply_consumption = -0.01
 	}
 
 	# EFFECTS
@@ -617,13 +617,13 @@ irregulars = {
 			irregular_infantry = {
 				combat_width = -0.4
 			}
-			category_light_infantry = {
+			irregular_infantry = {
 				defense = 0.1
 			}
 		}
 
 		improvised_officer_groups = {
-			category_light_infantry = {
+			irregular_infantry = {
 				max_organisation = 10
 				soft_attack = 0.1
 				breakthrough = 0.1
@@ -634,7 +634,7 @@ irregulars = {
 			mobilization_speed = 0.05
 		}
 		standardization_efforts = {
-			category_light_infantry = {
+			irregular_infantry = {
 				max_organisation = 10
 				soft_attack = 0.1
 			}
