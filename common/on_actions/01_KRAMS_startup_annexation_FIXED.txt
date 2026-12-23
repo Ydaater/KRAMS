@@ -1,4 +1,4 @@
-﻿# KRAMS: Converted from decisions/annexation_decisions.txt MP_annex_all.
+# KRAMS: Converted from decisions/annexation_decisions.txt MP_annex_all.
 # Runs at game startup if the custom rule is enabled.
 on_actions = {
     on_startup = {
@@ -107,10 +107,6 @@ on_actions = {
                 }
 
 
-
-                # KRAMS: Starting political power for Brazil and National France.
-                BRA = { add_political_power = 150 }
-                NFA = { add_political_power = 150 }
 
                 # ===== 1) A37: первая группа + Бутан =====
                 A37 = {

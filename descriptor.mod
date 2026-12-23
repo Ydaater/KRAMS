@@ -11,5 +11,5 @@ dependencies={
 	"Kaiserreich - Germany Simplified"
 }
 picture="thumbnail.png"
-supported_version="1.20.0.0"
+supported_version="1.20.2.1"
 remote_file_id="3729794964"
