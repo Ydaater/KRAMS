@@ -1,0 +1,50 @@
+# KRAMS - Move starting resources to Ungava and give starting PP.
+on_actions = {
+    on_startup = {
+        effect = {
+
+            # Tennessee
+            368 = {
+                add_resource = {
+                    type = steel
+                    amount = -90
+                }
+
+                add_resource = {
+                    type = coal
+                    amount = -5
+                }
+            }
+
+            # Alabama
+            367 = {
+                add_resource = {
+                    type = coal
+                    amount = -8
+                }
+            }
+
+            # Northern Ontario
+            682 = {
+                add_resource = {
+                    type = steel
+                    amount = 90
+                }
+
+                add_resource = {
+                    type = coal
+                    amount = 13
+                }
+            }
+
+            # Starting political power for Brazil and National France
+            BRA = {
+                add_political_power = 150
+            }
+
+            NFA = {
+                add_political_power = 150
+            }
+        }
+    }
+}
