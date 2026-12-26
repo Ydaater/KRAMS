@@ -62,7 +62,7 @@ sub_units = {
 			attack = 0.2
 		}
 		river = {
-			attack = 0.3
+			attack = 0.2
 		}
 		amphibious = {
 			attack = 0.5
@@ -131,7 +131,7 @@ sub_units = {
 			attack = 0.2
 		}
 		river = {
-			attack = 0.3
+			attack = 0.2
 		}
 		amphibious = {
 			attack = 0.5
@@ -200,7 +200,7 @@ sub_units = {
 			attack = 0.2
 		}
 		river = {
-			attack = 0.3
+			attack = 0.2
 		}
 		amphibious = {
 			attack = 0.5
@@ -269,7 +269,7 @@ sub_units = {
 			attack = 0.2
 		}
 		river = {
-			attack = 0.3
+			attack = 0.2
 		}
 		amphibious = {
 			attack = 0.5
