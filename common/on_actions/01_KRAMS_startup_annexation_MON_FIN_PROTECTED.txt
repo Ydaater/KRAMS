@@ -55,31 +55,38 @@ on_actions = {
                 	} 
                 }
 
+                # KRAMS: Finland — keep the Russia industry/navy transfer for AI;
+                # a human Finland instead receives a starting economic bonus.
                 FIN = {
-                	if = { 
-                		limit = { is_ai = yes }
-                		add_ideas = FIN_industry_to_RUS_idea
+                    if = {
+                        limit = { is_ai = yes }
+                        add_ideas = FIN_industry_to_RUS_idea
                         transfer_navy = { target = RUS }
-						add_equipment_to_stockpile = {
-							type = convoy_1
-							amount = -20
-						}
-						RUS = {
-							add_equipment_to_stockpile = {
-								type = convoy
-								amount = 20
-							}
-						}
-                	} 
+                        add_equipment_to_stockpile = {
+                            type = convoy_1
+                            amount = -20
+                        }
+                        RUS = {
+                            add_equipment_to_stockpile = {
+                                type = convoy
+                                amount = 20
+                            }
+                        }
+                    }
+                    else = {
+                        add_offsite_building = { type = industrial_complex level = 8 }
+                        add_political_power = 150
+                    }
                 }
 
+                # KRAMS: AI Mongolia keeps transferring industry to Russia.
                 MON = {
-                	if = { 
-                		limit = { is_ai = yes }
-                		add_ideas = MON_industry_to_RUS_idea
-                	} 
-
+                    if = {
+                        limit = { is_ai = yes }
+                        add_ideas = MON_industry_to_RUS_idea
+                    }
                 }
+
 
                SPA = {
                     if = { 
@@ -137,6 +144,22 @@ on_actions = {
                 	add_ideas = KRW_black_wednesday
 
                 	every_owned_state = {
+                        # KRAMS: Keep future MON player states intact while A37 is stripped.
+                        # For AI Mongolia, A37 keeps the original full cleanup.
+                        limit = {
+                            NOT = {
+                                AND = {
+                                    MON = { exists = yes is_ai = no }
+                                    OR = {
+                                        state = 621
+                                        state = 616
+                                        state = 348
+                                        state = 618
+                                        state = 1083
+                                    }
+                                }
+                            }
+                        }
                 		set_building_level = { type = arms_factory level = 0 }
                 		set_building_level = { type = industrial_complex level = 0 }
                 		set_building_level = { type = dockyard level = 0 }
@@ -151,6 +174,26 @@ on_actions = {
                 		set_building_level = { type = bunker level = 0 }
                 		set_building_level = { type = coastal_bunker level = 0 }
                 	}
+                }
+
+                # KRAMS: Human Mongolia gets the specified states only AFTER
+                # A37 has annexed its targets and cleared buildings in OTHER states.
+                # Its cleanup explicitly exempts these five states for human MON.
+                MON = {
+                    if = {
+                        limit = { is_ai = no }
+                        add_offsite_building = { type = arms_factory level = 5 }
+                        add_offsite_building = { type = industrial_complex level = 5 }
+                    }
+                }
+                if = {
+                    limit = { MON = { exists = yes is_ai = no } }
+                    # Remove the cores A37 gained when it annexed XSM/KUM/etc.
+                    621 = { remove_core_of = A37 add_core_of = MON transfer_state_to = MON }
+                    616 = { remove_core_of = A37 add_core_of = MON transfer_state_to = MON }
+                    348 = { remove_core_of = A37 add_core_of = MON transfer_state_to = MON }
+                    618 = { remove_core_of = A37 add_core_of = MON transfer_state_to = MON }
+                    1083 = { remove_core_of = A37 add_core_of = MON transfer_state_to = MON }
                 }
 
                 # ===== 2) NFA: Марокко, Либерия =====
