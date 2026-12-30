@@ -135,9 +135,7 @@ on_actions = {
                 	if = { limit = { HNN = { exists = yes } } HNN = { every_owned_state = { add_core_of = A37 } } annex_country = { target = HNN transfer_troops = no } }
                 	if = { limit = { KUM = { exists = yes } } KUM = { every_owned_state = { add_core_of = A37 } } annex_country = { target = KUM transfer_troops = no } }
                 	if = { limit = { URG = { exists = yes } } URG = { every_owned_state = { add_core_of = A37 } } annex_country = { target = URG transfer_troops = no } }
-                	if = { limit = { FOP = { exists = yes } } FOP = { every_owned_state = { add_core_of = A37 } } annex_country = { target = FOP transfer_troops = no } }
-                	if = { limit = { CHL = { exists = yes } } CHL = { every_owned_state = { add_core_of = A37 } } annex_country = { target = CHL transfer_troops = no } }
-                	if = { limit = { ARG = { exists = yes } } ARG = { every_owned_state = { add_core_of = A37 } } annex_country = { target = ARG transfer_troops = no } }
+                	if = { limit = { SIA = { exists = yes } } SIA = { every_owned_state = { add_core_of = A37 } } annex_country = { target = SIA transfer_troops = no } }
                 	if = { limit = { XSM = { exists = yes } } XSM = { every_owned_state = { add_core_of = A37 } } annex_country = { target = XSM transfer_troops = no } }
                 	if = { limit = { PHI = { exists = yes } } PHI = { every_owned_state = { add_core_of = A37 } } annex_country = { target = PHI transfer_troops = no } }
 
